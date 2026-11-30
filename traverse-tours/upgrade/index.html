@@ -181,7 +181,7 @@
       <h1>Cyber Monday: a full year of VIP for $69.</h1>
       <p class="intro">Through Cyber Monday, November 30, VIP costs the same as Basic. You get a package trip to plan every Monday, several hand-picked flight deals every Tuesday and Friday, and the free deal every Wednesday. A real Traverse agent books every one.</p>
       <div class="hero-cta">
-        <a class="button" href="https://traverse-tours.kit.com/products/vip">Get VIP for $69 a year</a>
+        <a class="button" href="https://traverse-tours.kit.com/products/vip?promo=CYBER26">Get VIP for $69 a year</a>
         <a class="see" href="#cmp-h">Compare plans</a>
       </div>
       <p class="alt">Use code <span class="code bf-code"></span> at checkout and choose Yearly. Rather pay monthly? <a href="https://traverse-tours.kit.com/products/basic">Basic is $7.99 a month</a>.</p>
@@ -323,7 +323,7 @@
 
   <script>
     // Cyber Monday VIP code ($60 off VIP yearly, ends 11-30). Must match the code created in Kit.
-    const BF_CODE = "CYBER69";
+    const BF_CODE = "CYBER26";
     document.querySelectorAll(".bf-code").forEach(el => { el.textContent = BF_CODE; });
 
     const phase = document.body.dataset.phase;
@@ -340,7 +340,7 @@
     const CTA = {
       free:  { text: "Join the free list", href: "https://traverse-tours.kit.com/ef63842b8f", quiet: true },
       basic: { text: "Get Basic for $69 a year", href: "https://traverse-tours.kit.com/products/basic" },
-      vip:   { text: phase === "bf" ? "Get VIP for $69 a year" : "Get VIP for $129 a year", href: "https://traverse-tours.kit.com/products/vip" }
+      vip:   { text: phase === "bf" ? "Get VIP for $69 a year" : "Get VIP for $129 a year", href: phase === "bf" ? "https://traverse-tours.kit.com/products/vip?promo=CYBER26" : "https://traverse-tours.kit.com/products/vip" }
     };
     const buttons = document.querySelectorAll(".plans button");
     function show(plan) {
