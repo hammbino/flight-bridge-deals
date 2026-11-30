@@ -178,8 +178,8 @@
     </section>
 
     <section class="hero" data-phases="bf">
-      <h1>Black Friday: a full year of VIP for $69.</h1>
-      <p class="intro">Through Monday, November 30, VIP costs the same as Basic. You get a package trip to plan every Monday, several hand-picked flight deals every Tuesday and Friday, and the free deal every Wednesday. A real Traverse agent books every one.</p>
+      <h1>Cyber Monday: a full year of VIP for $69.</h1>
+      <p class="intro">Through Cyber Monday, November 30, VIP costs the same as Basic. You get a package trip to plan every Monday, several hand-picked flight deals every Tuesday and Friday, and the free deal every Wednesday. A real Traverse agent books every one.</p>
       <div class="hero-cta">
         <a class="button" href="https://traverse-tours.kit.com/products/vip">Get VIP for $69 a year</a>
         <a class="see" href="#cmp-h">Compare plans</a>
@@ -203,7 +203,6 @@
     <div class="early" data-phases="bf">
       <p><strong>Already on Basic?</strong>
       You don't need to buy anything. Email <a href="mailto:info@flytraverse.com">info@flytraverse.com</a> by Monday, November 30, and we'll move you up to VIP at no extra cost.</p>
-      <p>Members get each Black Friday deal an hour before we post it anywhere else.</p>
     </div>
 
     <section class="week" aria-labelledby="week-h">
@@ -263,7 +262,7 @@
               <th scope="row">A package trip every Monday</th>
               <td class="no"><span aria-hidden="true">–</span><span class="sr">No</span></td><td class="no col-basic"><span aria-hidden="true">–</span><span class="sr">No</span></td><td class="yes col-vip"><span aria-hidden="true">✓</span><span class="sr">Yes</span></td>
             </tr>
-            <tr data-phases="pre bf">
+            <tr data-phases="pre">
               <th scope="row">Black Friday deals early</th>
               <td class="no"><span aria-hidden="true">–</span><span class="sr">No</span></td><td class="yes col-basic"><span aria-hidden="true">✓</span><span class="sr">Yes</span></td><td class="yes col-vip" data-phases="bf post"><span aria-hidden="true">✓</span><span class="sr">Yes</span></td>
             </tr>
@@ -275,7 +274,7 @@
               <th scope="row">Price</th>
               <td>$0</td>
               <td class="col-basic">$69 a year<small>or $7.99 a month</small></td>
-              <td class="col-vip" data-phases="bf">$69 for the first year<small>Black Friday price, through Nov 30</small></td>
+              <td class="col-vip" data-phases="bf">$69 for the first year<small>Cyber Monday price, through Nov 30</small></td>
               <td class="col-vip" data-phases="post">$129 a year<small>or $14.99 a month</small></td>
             </tr>
           </tbody>
@@ -323,8 +322,8 @@
   </footer>
 
   <script>
-    // Black Friday VIP code ($60 off VIP yearly). Must match the code created in Kit.
-    const BF_CODE = "BLACKFRIDAY";
+    // Cyber Monday VIP code ($60 off VIP yearly, ends 11-30). Must match the code created in Kit.
+    const BF_CODE = "CYBERMONDAY";
     document.querySelectorAll(".bf-code").forEach(el => { el.textContent = BF_CODE; });
 
     const phase = document.body.dataset.phase;
