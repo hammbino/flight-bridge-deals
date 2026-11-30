@@ -170,7 +170,7 @@
   <main>
     <section class="hero" data-phases="pre">
       <h1>Get more trips from Salt Lake City, picked for you.</h1>
-      <p class="intro">Everyone on our free list gets one flight deal every Wednesday. Basic adds several hand-picked flight deals every Tuesday and Friday. A real Traverse agent books every one.</p>
+      <p class="intro">Everyone on our free list gets one flight deal every Wednesday. Basic gets the first look: 5 or more hand-picked flight deals every Monday. A real Traverse agent books every one.</p>
       <div class="hero-cta">
         <a class="button" href="https://traverse-tours.kit.com/products/basic">Get Basic for $69 a year</a>
         <a class="see" href="#cmp-h">Compare plans</a>
@@ -179,7 +179,7 @@
 
     <section class="hero" data-phases="bf">
       <h1>Cyber Monday: a full year of VIP for $69.</h1>
-      <p class="intro">Through Cyber Monday, November 30, VIP costs the same as Basic. You get a package trip to plan every Monday, several hand-picked flight deals every Tuesday and Friday, and the free deal every Wednesday. A real Traverse agent books every one.</p>
+      <p class="intro">Through Cyber Monday, November 30, VIP costs the same as Basic. You get 5 or more hand-picked flight deals every Monday, the free deal every Wednesday, and a package trip to plan every Friday. A real Traverse agent books every one.</p>
       <div class="hero-cta">
         <a class="button" href="https://traverse-tours.kit.com/products/vip?promo=CYBER26">Get VIP for $69 a year</a>
         <a class="see" href="#cmp-h">Compare plans</a>
@@ -189,7 +189,7 @@
 
     <section class="hero" data-phases="post">
       <h1>Get more trips from Salt Lake City, picked for you.</h1>
-      <p class="intro">Everyone on our free list gets one flight deal every Wednesday. Basic adds several hand-picked flight deals every Tuesday and Friday. VIP adds a package trip every Monday on top of that. A real Traverse agent books every one.</p>
+      <p class="intro">Everyone on our free list gets one flight deal every Wednesday. Basic gets the first look: 5 or more hand-picked flight deals every Monday. VIP adds a package trip every Friday on top of that. A real Traverse agent books every one.</p>
       <div class="hero-cta">
         <a class="see" href="#cmp-h">Compare all plans</a>
       </div>
@@ -255,11 +255,11 @@
               <td class="yes"><span aria-hidden="true">✓</span><span class="sr">Yes</span></td><td class="yes col-basic"><span aria-hidden="true">✓</span><span class="sr">Yes</span></td><td class="yes col-vip" data-phases="bf post"><span aria-hidden="true">✓</span><span class="sr">Yes</span></td>
             </tr>
             <tr>
-              <th scope="row">Several hand-picked flight deals, Tuesday and Friday</th>
+              <th scope="row">5 or more hand-picked flight deals, Monday</th>
               <td class="no"><span aria-hidden="true">–</span><span class="sr">No</span></td><td class="yes col-basic"><span aria-hidden="true">✓</span><span class="sr">Yes</span></td><td class="yes col-vip" data-phases="bf post"><span aria-hidden="true">✓</span><span class="sr">Yes</span></td>
             </tr>
             <tr data-phases="bf post">
-              <th scope="row">A package trip every Monday</th>
+              <th scope="row">A package trip every Friday</th>
               <td class="no"><span aria-hidden="true">–</span><span class="sr">No</span></td><td class="no col-basic"><span aria-hidden="true">–</span><span class="sr">No</span></td><td class="yes col-vip"><span aria-hidden="true">✓</span><span class="sr">Yes</span></td>
             </tr>
             <tr data-phases="pre">
@@ -329,13 +329,13 @@
     const phase = document.body.dataset.phase;
     const WEEK = {
       free:  { wed: "The free weekly deal" },
-      basic: { tue: "Several hand-picked flight deals", wed: "The free weekly deal", fri: "More flight deals for the weekend" },
-      vip:   { mon: "A package trip to plan", tue: "Several hand-picked flight deals", wed: "The free weekly deal", fri: "More flight deals for the weekend" }
+      basic: { mon: "5 or more hand-picked flight deals", wed: "The free weekly deal" },
+      vip:   { mon: "5 or more hand-picked flight deals", wed: "The free weekly deal", fri: "A package trip to plan" }
     };
     const NOTE = {
       free: "One email a week, every Wednesday.",
-      basic: "Three emails a week. Friday's lands in time to talk it over this weekend.",
-      vip: "Four emails a week, starting each Monday with a full trip to plan."
+      basic: "Two emails a week. Monday's deals give you the first look, so you have all week to book.",
+      vip: "Three emails a week, ending each Friday with a full trip to talk over this weekend."
     };
     const CTA = {
       free:  { text: "Join the free list", href: "https://traverse-tours.kit.com/ef63842b8f", quiet: true },
